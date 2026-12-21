@@ -1,0 +1,26 @@
+Bibliotecas incluidas para que funcione GTK 3 en Windows (tomadas de conda-forge):
+
+atk-1.0 2.38.0 - LGPL-2.0-or-later
+cairo 1.18.6 - LGPL-2.1-only OR MPL-1.1
+epoxy 1.5.10 - MIT
+fontconfig 2.18.4 - MIT
+fribidi 1.0.18 - LGPL-2.1-or-later
+gdk-pixbuf 2.44.8 - LGPL-2.1-or-later
+graphite2 1.3.15 - LGPL-2.0-or-later
+gtk3 3.24.52 - LGPL-2.0-or-later
+libbrotlicommon 1.2.1 - MIT
+libbrotlidec 1.2.1 - MIT
+libexpat 2.11.0 - MIT
+libffi 3.7.0 - MIT
+libfreetype6 2.15.0 - GPL-2.0-only OR FTL
+libglib 2.90.3 - LGPL-2.1-or-later
+libharfbuzz 15.2.0 - MIT
+libiconv 1.18 - LGPL-2.1-only
+libintl 0.22.5 - LGPL-2.1-or-later
+libjpeg-turbo 3.2.2 - IJG AND BSD-3-Clause AND Zlib
+libpango 1.58.3 - LGPL-2.1-or-later
+libpng 1.6.59 - zlib-acknowledgement
+libzlib 1.3.2 - Zlib
+pcre2 10.49 - BSD-3-Clause
+pixman 0.46.4 - MIT
+vc14_runtime 14.52.37029 - LicenseRef-MicrosoftVisualCpp2015-2022Runtime

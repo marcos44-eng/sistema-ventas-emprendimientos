@@ -1,3 +1,4 @@
 *.exe
+!ejecutable/ejecutable.exe
 *.dat
 programa

@@ -29,6 +29,15 @@ Si se cambia una estructura de `funciones.h`, hay que borrar los `.dat` anterior
 Cada registro se ubica por su ID con `fseek`. Al eliminar, el registro no se borra: se marca con
 `activo = 0`, asi los ID no cambian y el historial sigue completo.
 
+## Usar en Windows sin instalar nada
+
+1. En GitHub: **Code > Download ZIP**, y extraer todo el ZIP.
+2. Abrir la carpeta `ejecutable` y dar doble clic en `ejecutable.exe` (Windows 10 u 11 de 64 bits).
+
+El `.exe` necesita los archivos `.dll` y la carpeta `share` que estan a su lado: para compartirlo hay que
+enviar la carpeta `ejecutable` completa. Si Windows muestra un aviso, es porque el programa no tiene firma
+digital. Las licencias de las bibliotecas estan en `ejecutable/licencias`.
+
 ## Compilar
 
 **Windows (MSYS2, terminal UCRT64):**
