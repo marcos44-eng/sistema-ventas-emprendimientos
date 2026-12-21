@@ -1,13 +1,13 @@
-# Sistema para emprendimientos
+# Sistema de inventario y ventas
 
-Programa en C con ventana (GTK 3) para manejar los productos, clientes, compras y ventas de cualquier
-emprendimiento: ropa, comida, tecnologia, vehiculos, etc. El nombre del negocio se cambia desde **Inicio**.
+Programa en C con ventana (GTK 3) para manejar productos, clientes, compras y ventas. Todos los datos
+se guardan en archivos binarios.
 
 ![Buscar y vender](capturas/buscar.png)
 
 ## Que hace
 
-- **Inicio:** resumen del negocio.
+- **Inicio:** resumen de productos, clientes, ventas y compras; aqui se cambia el nombre del negocio.
 - **Productos:** crear, editar, eliminar y registrar compras (aumentan la cantidad).
 - **Clientes:** datos, lo que buscan y su presupuesto.
 - **Buscar y vender:** productos disponibles segun tipo, marca, condicion y precio maximo; registra la venta.
@@ -56,7 +56,7 @@ make
 ./programa
 ```
 
-## Caso de prueba (concesionaria)
+## Caso de prueba
 
 1. En **Productos** crear estos productos (condicion Usado, cantidad 1):
 
